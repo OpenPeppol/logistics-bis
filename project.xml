@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Project xmlns="urn:fdc:difi.no:2017:vefa:structure:Project-1">
-    <Name>Peppol Logistics - Release 1.4 </Name>
+    <Name>Peppol Logistics - Release 1.4.1 </Name>
 
 	<!-- Introduction -->
 
@@ -379,10 +379,6 @@
 		<Path>structure/namespace/ubl-waybill.xml</Path>
 	</Resource>
     	<Resource>
-		<Type>Namespace-1</Type>
-		<Path>structure/namespace/ubl-manifest.xml</Path>
-	</Resource>
-	<Resource>
 		<Type>Namespace-1</Type>
 		<Path>structure/namespace/ubl-manifest.xml</Path>
 	</Resource>

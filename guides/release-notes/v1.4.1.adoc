@@ -1,0 +1,28 @@
+= Version 1.4
+[horizontal]
+Release date::	Nov 2026
+				* Date of member review:	2026-12-18
+				* Date of publication:		2027-01-18
+				* Mandatory to use from:	2027-03-18
+
+[NOTE]
+====
+This is an addition to the fourth release update of the Peppol Logistics standard. This time only minor changes are included.
+====
+
+== Updated Transactions
+* Peppol Waybill 1.1 (T125)
+** Support for using the Waybill as an electronic CMR consignment note (eCMR). New optional elements: issue location, notes (CMR clause), carrier's reservations (remarks), carrier service instructions (transshipment not allowed), customs instructions, declared value, special instructions, total number of packages, packages on transport handling units, actual delivery transport event, performing carrier, cash on delivery (collect payment terms), freight charges, successive carrier sequence, insurance, taking over transport event, agreed time limit (requested delivery period) and signatory role (reason code) on signatures. Signatures can be given on transport events.
+** All new elements are optional; existing Waybills remain valid.
+
+
+== New Rules
+* PEPPOL-T125-R060 to R069 (warnings): the particulars of CMR Article 6(1) for a CMR consignment note where a place or country of the carriage is outside the EU.
+* PEPPOL-T125-R070: an instruction about transshipment must have the fixed text "Transshipment not allowed".
+* PEPPOL-T125-R072 (warning): signatures in a CMR consignment note should state the signatory role.
+
+== Changes Use-case Example files.
+* Waybill_Example_CMR.xml is added: a Waybill used as an eCMR for road transport from Denmark to Norway.
+
+== Request For Change (RFC) that are included/solved in Release 1.4.1
+* LLC 41 - eCMR Compliance 
