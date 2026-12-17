@@ -1,6 +1,6 @@
 = Version 1.4.1
 [horizontal]
-Release date::	Nov 2026
+Release date::	Jan 2027
 				* Date of member review:	2026-12-18
 				* Date of publication:		2027-01-18
 				* Mandatory to use from:	2027-03-18
