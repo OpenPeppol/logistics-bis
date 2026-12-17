@@ -1,4 +1,4 @@
-= Version 1.4
+= Version 1.4.1
 [horizontal]
 Release date::	Nov 2026
 				* Date of member review:	2026-12-18
