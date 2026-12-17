@@ -10,6 +10,8 @@ openPeppol AISBL <http://www.peppol.org/>
 :title-logo-image: peppol.png
 
 :leveloffset: +1
+include::v1.4.1.adoc[]
+
 include::v1.4.adoc[]
 
 include::v1.3-hotfix.adoc[]
