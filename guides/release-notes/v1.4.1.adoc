@@ -19,7 +19,10 @@ This is an addition to the fourth release update of the Peppol Logistics standar
 == New Rules
 * PEPPOL-T125-R060 to R069 (warnings): the particulars of CMR Article 6(1) for a CMR consignment note where a place or country of the carriage is outside the EU.
 * PEPPOL-T125-R070: an instruction about transshipment must have the fixed text "Transshipment not allowed".
+* PEPPOL-T125-R071: cash on delivery, given as collect payment terms, must have an amount greater than zero.
 * PEPPOL-T125-R072 (warning): signatures in a CMR consignment note should state the signatory role.
+* PEPPOL-T125-R073 (warning): the total number of packages should match the sum of the package quantities on the transport handling units.
+* PEPPOL-T125-R074 (warning): the successive carrier sequence should be unique for each main carriage shipment stage.
 
 == Changes Use-case Example files.
 * Waybill_Example_CMR.xml is added: a Waybill used as an eCMR for road transport from Denmark to Norway.
