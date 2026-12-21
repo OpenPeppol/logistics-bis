@@ -377,6 +377,7 @@
             </cac:CarrierParty>
             <cac:TransportMeans>
                <cbc:JourneyID>AY954</cbc:JourneyID>
+               <cbc:RegistrationNationalityID>FI</cbc:RegistrationNationalityID>
                <cbc:RegistrationNationality>Finland</cbc:RegistrationNationality>
                <cac:RoadTransport>
                   <cbc:LicensePlateID>DF10958</cbc:LicensePlateID>          
@@ -472,6 +473,7 @@
          <cbc:TransportModeCode>3</cbc:TransportModeCode>
          <cbc:TransportMeansTypeCode>31</cbc:TransportMeansTypeCode>
          <cac:TransportMeans>
+            <cbc:RegistrationNationalityID>DK</cbc:RegistrationNationalityID>
             <cbc:RegistrationNationality>Denmark</cbc:RegistrationNationality>
             <cac:AirTransport>
                <cbc:AircraftID>JA8088</cbc:AircraftID>        

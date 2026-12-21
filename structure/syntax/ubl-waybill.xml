@@ -1754,10 +1754,10 @@
                   <Value type="EXAMPLE">650</Value>
                </Element>
             </Element>
-            <Element cardinality="0..1">
+            <Element cardinality="0..n">
                <Term>cac:MainCarriageShipmentStage</Term>
                <Name>Main Carriage Shipment Stage </Name>
-               <Description>The first non-road transport or the main road transport for this consignment. </Description>
+               <Description>The first non-road transport or the main road transport for this consignment. Repeated for each successive carrier when the carriage is performed by successive carriers (CMR Article 34). </Description>
                <Element cardinality="1..1">
                   <Term>cbc:TransportModeCode</Term>
                   <Name>Transport mode code</Name>
@@ -1817,6 +1817,13 @@
                      <Name>Journey ID </Name>
                      <Description>The Journey ID, eg. flight number used for this shipment stage</Description>
                      <Value type="EXAMPLE">AY954</Value>
+                  </Element>
+                  <Element cardinality="0..1">
+                     <Term>cbc:RegistrationNationalityID</Term>
+                     <Name>Registration nationality identifier </Name>
+                     <Description>An identifier for the country in which this means of transport is registered. </Description>
+                     <Reference type="CODE_LIST">ISO3166</Reference>
+                     <Value type="EXAMPLE">FI</Value>
                   </Element>
                   <Element cardinality="0..1">
                      <Term>cbc:RegistrationNationality</Term>
@@ -2326,6 +2333,13 @@
                <Name>Transport means </Name>
                <Description>The means of transport used in this shipment stage.</Description>
                <Reference type="RULE">PEPPOL-T125-R051</Reference>
+               <Element cardinality="0..1">
+                  <Term>cbc:RegistrationNationalityID</Term>
+                  <Name>Registration nationality identifier </Name>
+                  <Description>An identifier for the country in which this means of transport is registered. </Description>
+                  <Reference type="CODE_LIST">ISO3166</Reference>
+                  <Value type="EXAMPLE">DK</Value>
+               </Element>
                <Element cardinality="0..1">
                   <Term>cbc:RegistrationNationality</Term>
                   <Name>Registration nationality </Name>
