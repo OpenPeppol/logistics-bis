@@ -1423,8 +1423,8 @@
 			
 			<cac:MainCarriageShipmentStage>
 				<?Name Main Carriage Shipment Stage ?>
-				<?Description The first non-road transport or the main road transport for this consignment. ?>
-				<?Cardinality 0..1?>
+				<?Description The first non-road transport or the main road transport for this consignment. Repeated for each successive carrier when the carriage is performed by successive carriers (CMR Article 34). ?>
+				<?Cardinality 0..n?>
 				<cbc:TransportModeCode>4
 				<?Name Transport mode code?>
 				<?Description A code signifying the method of transport used for this shipment stage. ?>
@@ -1476,6 +1476,12 @@
 					<?Description The Journey ID, eg. flight number used for this shipment stage?>
 					<?Cardinality 0..1?>
 					</cbc:JourneyID> 
+					<cbc:RegistrationNationalityID>FI
+					<?Name Registration nationality identifier ?>
+					<?Description An identifier for the country in which this means of transport is registered. ?>
+					<?Cardinality 0..1?>
+					<?CodeList ISO3166?>
+					</cbc:RegistrationNationalityID>
 					<cbc:RegistrationNationality>Finland
 					<?Name Registration nationality ?>
 					<?Description The country in which the means of transport is registered. Required for the registration of the means of transport under eFTI. ?>
@@ -1876,6 +1882,12 @@
 				<?Description The means of transport used in this shipment stage.?>
 				<?Cardinality 0..1?>
 				<?Rule PEPPOL-T125-R051?>
+				<cbc:RegistrationNationalityID>DK
+				<?Name Registration nationality identifier ?>
+				<?Description An identifier for the country in which this means of transport is registered. ?>
+				<?Cardinality 0..1?>
+				<?CodeList ISO3166?>
+				</cbc:RegistrationNationalityID>
 				<cbc:RegistrationNationality>Denmark
 					<?Name Registration nationality ?>
 					<?Description The country in which the means of transport is registered. Required for the registration of the means of transport under eFTI. ?>
